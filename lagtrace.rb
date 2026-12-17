@@ -5,20 +5,20 @@
 class Lagtrace < Formula
   desc "Find out where the time goes when an API is slow"
   homepage "https://github.com/FinzyPHINZY/lagtrace"
-  version "1.0.0"
+  version "1.1.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.0.0/lagtrace_1.0.0_darwin_amd64.tar.gz"
-      sha256 "0163c8abdae7cf7978e341c36ffbadebaaf88f010e93f5d425b12e61d0f445b1"
+      url "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.1.0/lagtrace_1.1.0_darwin_amd64.tar.gz"
+      sha256 "4d77a48c2c82ad8d180e4e6284fc8974b890d81187293374909a36271dc65c33"
 
       define_method(:install) do
         bin.install "lagtrace"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.0.0/lagtrace_1.0.0_darwin_arm64.tar.gz"
-      sha256 "4eb933b0f08b434e0e85e6faefd88ac34d47652459195246c3b0a0f1c0e14b7c"
+      url "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.1.0/lagtrace_1.1.0_darwin_arm64.tar.gz"
+      sha256 "b46eab02974af0b4a5c5fd3470841bff5958cd5d4f06ed6ab33b0dc17e471ffa"
 
       define_method(:install) do
         bin.install "lagtrace"
@@ -28,15 +28,15 @@ class Lagtrace < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.0.0/lagtrace_1.0.0_linux_amd64.tar.gz"
-      sha256 "5163125955d678d511b410f40d72c362d25fbda985e7e5fa4bc26208cb14c287"
+      url "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.1.0/lagtrace_1.1.0_linux_amd64.tar.gz"
+      sha256 "190279753dc8970780b763a34e57ee614082fde59aa2ca75b7ea66c9411c6b63"
       define_method(:install) do
         bin.install "lagtrace"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.0.0/lagtrace_1.0.0_linux_arm64.tar.gz"
-      sha256 "75f4fde3a4f81f54369a6ca667d5d94c1e40af8561fe57f0fefe970ba80d3d26"
+      url "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.1.0/lagtrace_1.1.0_linux_arm64.tar.gz"
+      sha256 "b6ecae1c0f8c135419f763e252b6d86cec3934800acad1b6017f0269d0221dad"
       define_method(:install) do
         bin.install "lagtrace"
       end
